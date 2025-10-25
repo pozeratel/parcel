@@ -1,0 +1,1 @@
+{"mappings":"ACCA","sources":["parcel.ddf6d569.css","src/style.css"],"sourcesContent":["h1 {\n  color: #ff69b4;\n  font-family: cursive;\n}\n/*# sourceMappingURL=parcel.ddf6d569.css.map */\n","\r\nh1 {\r\n  color: hotpink;\r\n  font-family: cursive;\r\n}"],"names":[],"version":3,"file":"parcel.ddf6d569.css.map"}
